@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBFP — Olimpíada Brasileira de Finanças Pessoais</title>
+<meta name="description" content="Olimpíada Brasileira de Finanças Pessoais para escolas do Piauí e da Bahia, do 4º ao 9º ano.">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-pagina="inicio">
+<div class="moldura">
+<div class="folha">
+
+  <div id="topo-site"></div>
+
+  <main id="conteudo" tabindex="-1">
+
+  <!-- =============================================================== HERO: chuva que rega a semente -->
+  <section id="inicio" class="hero" aria-label="Apresentação">
+    <div class="hero-nevoa" aria-hidden="true"></div>
+    <div class="bloom" aria-hidden="true"></div>
+    <div class="hero-luz" aria-hidden="true"></div>
+    <canvas id="chuvaCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+    <div class="chip" data-rise><i data-i="gota"></i> Escolas do Piauí e da Bahia · 4º ao 9º ano</div>
+
+    <div class="hero-titulo-caixa">
+      <h1 class="titulo" data-rise>Olimpíada Brasileira<br>de <em>Finanças Pessoais</em></h1>
+      <!-- blocos flutuantes: presos às bordas do título (perto dele, não nos cantos da tela) -->
+      <div class="tile tile-1" data-drift="1"><span class="tile-ic"><i data-i="camadas"></i></span><div><b>3 fases</b><span class="sub">da escola ao centro regional</span></div></div>
+      <div class="tile tile-2" data-drift="2"><span class="tile-ic"><i data-i="lisa"></i></span><div><b>Estudo na Lisa</b><span class="sub">aulas, prática e tutor</span></div></div>
+      <div class="tile tile-3" data-drift="3"><span class="tile-ic"><i data-i="moeda"></i></span><div><b>Dinheiro do dia a dia</b><span class="sub">do 4º ao 9º ano</span></div></div>
+    </div>
+
+    <p class="hero-lead" data-rise>Lorem ipsum: os alunos estudam na Lisa, fazem as provas na própria escola e aprendem a cuidar do dinheiro do dia a dia.</p>
+
+    <div class="hero-ctas" data-rise>
+      <a href="#contato" class="btn btn-verde">Inscrever minha escola <i data-i="seta" class="ic-seta"></i></a>
+      <a href="#como-funciona" class="btn btn-branco">Como funciona <i data-i="desce" class="ic-desce"></i></a>
+    </div>
+
+    <!-- MASCOTE DEFINITIVO (aprovado pelo Samuel em 10/12/2026). Fonte: OBFP/mascote/semente.svg.
+         As partes abaixo são cópia fiel do arquivo (ids, formas e cores); só o recorte (viewBox)
+         e a sombra no chão são do site. Se o mascote mudar, copie de novo as partes do arquivo.
+         O chuva.js anima: #caule e #folha-esquerda/#folha-direita (brotar), #olho-esquerdo/#olho-direito
+         (piscar), #aba (abre um pouco no pulinho) e usa #corpo para a chuva "bater" na semente. -->
+    <div class="hero-palco">
+      <div class="semente-wrap" id="semente" role="img" aria-label="Mascote: uma semente com um broto que cresce com a chuva">
+        <svg viewBox="112 44 288 424" aria-hidden="true">
+          <ellipse cx="256" cy="452" rx="104" ry="11" fill="rgba(17,24,39,0.14)"/>
+          <g id="broto">
+          <g transform="translate(256,122)">
+          <path id="caule" d="M0,0 C0,-10 -2,-18 0,-28" fill="none" stroke="#00BA50" stroke-width="8" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(254,96)">
+          <g id="folha-esquerda">
+          <path transform="rotate(-152) scale(0.82)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
+          </g>
+          </g>
+          <g transform="translate(257,94)">
+          <g id="folha-direita">
+          <path transform="rotate(-32)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
+          </g>
+          </g>
+          </g>
+
+          <g id="corpo">
+          <path id="corpo-principal" d="M238.5,119.4 C244.2,118.5 250.0,118 256.0,118 C334.2,118 389.4,200 389.4,292 C389.4,360 350.3,404 306.6,428 C288.2,438 272.1,452 256.0,452 C252.3,452 248.6,451.3 245.0,450 C237.6,446.7 229.4,440.6 224.5,434.7 C140.9,332.8 142.6,212.9 216.3,131.7 C221.6,126.1 230.5,121.2 238.5,119.4 Z" fill="#8B4F2B"/>
+          <path id="aba" d="M182.5,413.2 C148.9,387.5 122.6,347.8 122.6,292 C122.6,234.4 144.2,180.7 179.6,148.6 C199.4,135.7 203.1,138.8 188.8,156.5 C141.0,227.3 140.4,319.6 194.0,403.8 C207.2,422.1 202.6,425.8 182.5,413.2 Z" fill="#8B4F2B"/>
+          </g>
+
+          <g id="rosto">
+          <rect id="olho-esquerdo" x="208.2" y="221" width="34" height="50" rx="17" fill="#1E1A18"/>
+          <rect id="olho-direito" x="288.2" y="221" width="34" height="50" rx="17" fill="#1E1A18"/>
+          <!-- Oficialmente sem boca. A boca existe só para quando ele "fala": mostrar com display. -->
+          <path id="boca" display="none" d="M245.2,300 Q265.2,324 285.2,300" fill="none" stroke="#1E1A18" stroke-width="9.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <svg class="hero-chao" viewBox="0 0 1400 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 70V40C300 10 520 6 700 18C900 30 1100 8 1400 36V70Z" fill="var(--verde-tinta-2)"/>
+      <path d="M0 70V54C350 30 560 28 700 32C860 36 1080 32 1400 52V70Z" fill="var(--verde)"/>
+    </svg>
+
+    <div class="hero-dica" data-rise>
+      <span class="hero-dica-ic"><i data-i="regador"></i></span>
+      <div>
+        <b id="dicaTitulo">A chuva está regando…</b>
+        <span class="sub" id="dicaSub">Clique na tela para pegar o regador</span>
+        <span class="hero-medidor" aria-hidden="true"><i id="medidorAgua"></i></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== FRASE que foca palavra por palavra (GSAP) -->
+  <section class="secao frase" aria-label="Manifesto">
+    <h2 class="titulo scroll-reveal" data-reveal-opacity="0.1" data-reveal-blur="8px" data-reveal-y="20px" data-reveal-stagger="0.08" data-reveal-start="top 90%" data-reveal-end="bottom 60%">
+      Do troco do lanche à primeira mesada, cuidar do dinheiro é uma escolha de cada dia. A OBFP transforma essas escolhas em <em class="destaque-verde">pequenas sementes</em> que crescem com cada aluno.
+    </h2>
+  </section>
+
+  <!-- =============================================================== POR QUE PARTICIPAR -->
+  <section id="por-que" class="secao">
+    <div class="conteiner">
+      <div class="cabeca-com-foto">
+        <div class="secao-cabeca" data-rise>
+          <span class="etiqueta"><i data-i="broto"></i> Por que participar</span>
+          <h2 class="titulo">Lorem ipsum para aprender com o que acontece no dia a dia.</h2>
+          <p>Na feira, na cantina, na mesada: lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+        </div>
+        <!-- FOTO: para trocar, substitua o arquivo (mesmo nome) ou o src. Vertical 4:5. -->
+        <figure class="foto foto-feira" data-rise>
+          <img src="assets/img/foto-feira-escolha.jpg" alt="Numa feira, uma menina compara uma manga e um abacaxi na mão, e a mãe, com uma cesta de palha, sorri ao lado" width="1546" height="1920" loading="lazy" decoding="async" onerror="this.hidden=true">
+        </figure>
+      </div>
+      <div class="grade grade-3">
+        <article class="card" data-rise><span class="card-ic"><i data-i="broto"></i></span><h3>Começa no 4º ano</h3><p>Lorem ipsum dolor sit amet: a olimpíada começa cedo, no 4º e no 5º ano, e acompanha o aluno até o 9º.</p><p class="card-meta"><i data-i="relogio"></i> 4º ao 9º ano</p></article>
+        <article class="card" data-rise><span class="card-ic"><i data-i="moeda"></i></span><h3>Dinheiro do dia a dia</h3><p>Troco, mesada, compras e metas. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p class="card-meta"><i data-i="relogio"></i> Situações reais</p></article>
+        <article class="card" data-rise><span class="card-ic"><i data-i="lisa"></i></span><h3>Trilha de estudo na Lisa</h3><p>Aulas, prática e tutor de IA para estudar antes de cada fase. Ut enim ad minim veniam, quis nostrud.</p><p class="card-meta"><i data-i="relogio"></i> Estudo guiado</p></article>
+        <article class="card" data-rise><span class="card-ic"><i data-i="prova"></i></span><h3>Prova na própria escola</h3><p>1ª e 2ª fases com prova impressa, aplicada na escola. Duis aute irure dolor in reprehenderit.</p><p class="card-meta"><i data-i="relogio"></i> 2 fases na escola</p></article>
+        <article class="card" data-rise><span class="card-ic"><i data-i="professor"></i></span><h3>Professor junto</h3><p>Material de apoio para quem acompanha a turma. Excepteur sint occaecat cupidatat non proident.</p><p class="card-meta"><i data-i="relogio"></i> Apoio ao professor</p></article>
+        <article class="card" data-rise><span class="card-ic"><i data-i="trofeu"></i></span><h3>Reconhecimento</h3><p>Medalhas e certificados para alunos e escolas. Nemo enim ipsam voluptatem quia voluptas sit.</p><p class="card-meta"><i data-i="relogio"></i> Premiação a definir</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== CONHEÇA O SID (mascote) -->
+  <section id="sid" class="secao" style="padding-top:0" aria-labelledby="sid-titulo">
+    <div class="conteiner">
+      <div class="sid-bloco">
+        <div class="sid-arte" data-rise>
+          <span class="sid-halo" aria-hidden="true"></span>
+          <img class="sid-grande" src="assets/img/semente.svg" alt="O Sid: uma semente marrom com olhinhos e um broto verde" width="512" height="512" data-drift="2">
+        </div>
+        <div class="sid-texto">
+          <span class="etiqueta" data-rise><i data-i="broto"></i> O mascote</span>
+          <h2 class="titulo" id="sid-titulo" data-rise>Conheça o Sid</h2>
+          <p class="sid-apoio" data-rise>Ele começa como semente e cresce junto com você, fase a fase.</p>
+          <p class="sid-lorem" data-rise>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+          <ul class="sid-papeis">
+            <li data-rise><span class="sid-ic"><i data-i="lisa"></i></span><div><b>Te acompanha na Lisa</b><span>Lorem ipsum dolor sit amet.</span></div></li>
+            <li data-rise><span class="sid-ic"><i data-i="trofeu"></i></span><div><b>Comemora cada fase</b><span>Consectetur adipiscing elit.</span></div></li>
+            <li data-rise><span class="sid-ic"><i data-i="moeda"></i></span><div><b>Dá dicas do dia a dia</b><span>Sed do eiusmod tempor.</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <!-- As formas do Sid: desenhos PARADOS (mascote/formas.html), ainda não aprovados.
+           Para trocar, substitua os arquivos assets/img/sid-*.svg (mesmos nomes). -->
+      <ol class="sid-trilha" aria-label="O Sid se transforma ao longo da jornada">
+        <li data-rise><img src="assets/img/semente.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Semente</span></li>
+        <li data-rise><img src="assets/img/sid-muda.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Muda</span></li>
+        <li data-rise><img src="assets/img/sid-nota.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Nota</span></li>
+        <li data-rise><img src="assets/img/sid-carteira.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Carteira</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- =============================================================== NÚMEROS (pílulas em leque, contam ao aparecer) -->
+  <section class="secao" style="padding-top:0" aria-label="Questões por fase">
+    <div class="conteiner" style="max-width:1024px">
+      <div class="pilulas">
+        <div class="pilula pilula-1" data-rise><p class="num" data-contar="20"><span class="v">20</span></p><p class="leg">questões na 1ª fase</p></div>
+        <div class="pilula pilula-destaque" data-rise><p class="num" data-contar="30"><span class="v">30</span></p><p class="leg">questões na 2ª fase</p></div>
+        <div class="pilula pilula-3" data-rise><p class="num" data-contar="10"><span class="v">10</span></p><p class="leg">questões na 3ª fase</p></div>
+      </div>
+      <p class="pilulas-nota" data-rise>No Nível 1, a 3ª fase tem 8 questões. Números provisórios, a confirmar no edital.</p>
+    </div>
+  </section>
+
+  <!-- =============================================================== COMO FUNCIONA -->
+  <section id="como-funciona" class="secao" style="padding-top:0">
+    <div class="conteiner">
+      <div class="secao-cabeca" data-rise>
+        <span class="etiqueta"><i data-i="camadas"></i> Como funciona</span>
+        <h2 class="titulo">Estuda, faz a prova na escola e chega à final.</h2>
+      </div>
+      <div class="etapas">
+        <article class="etapa" data-rise>
+          <div class="etapa-texto">
+            <p class="etapa-num">Etapa 01 · Estudo</p>
+            <h3>O aluno estuda na Lisa, no ritmo dele.</h3>
+            <div class="etapa-itens">
+              <p><b>Aulas —</b> lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <p><b>Prática —</b> exercícios no formato da prova, com correção na hora.</p>
+              <p><b>Tutor de IA —</b> tira dúvidas a qualquer hora, sem dar a resposta pronta.</p>
+            </div>
+          </div>
+          <div class="etapa-arte arte-lisa">
+            <div class="painel" style="left:28px;top:28px;right:64px" aria-hidden="true"><div class="barra" style="width:66%"></div><div class="barra" style="width:48%"></div></div>
+            <div class="painel painel-escuro" style="left:64px;top:108px;right:28px" aria-hidden="true"><div class="barra" style="width:52%"></div><div class="barra" style="width:76%"></div></div>
+            <!-- FOTO por cima da ilustração. Para trocar, substitua o arquivo (mesmo nome) ou o src. 3:2. -->
+            <img class="etapa-foto" src="assets/img/foto-estudo-tablet.jpg" alt="Dois alunos estudam juntos num tablet na biblioteca da escola; o menino aponta para a tela e a menina sorri" width="1920" height="1288" loading="lazy" decoding="async" onerror="this.hidden=true">
+            <span class="selo-mini" style="left:20px;bottom:20px"><i data-i="lisa"></i> Tutor de IA</span>
+          </div>
+        </article>
+        <article class="etapa inverte" data-rise>
+          <div class="etapa-texto">
+            <p class="etapa-num">Etapa 02 · 1ª e 2ª fases</p>
+            <h3>As duas primeiras provas acontecem na escola.</h3>
+            <div class="etapa-itens">
+              <p><b>1ª fase —</b> 20 questões, prova impressa aplicada pela própria escola.</p>
+              <p><b>2ª fase —</b> 30 questões para quem se classificar. Sed do eiusmod tempor.</p>
+              <p><b>Correção —</b> lorem ipsum dolor sit amet, ut labore et dolore.</p>
+            </div>
+          </div>
+          <div class="etapa-arte arte-prova" aria-hidden="true">
+            <div class="painel" style="left:28px;top:26px;right:28px">
+              <div class="barra" style="width:40%;margin-bottom:14px"></div>
+              <div class="bolhas-q"><i class="marcada"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="marcada"></i><i></i><i></i><i></i><i class="marcada"></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="colunas" style="right:36px;bottom:28px;height:72px"><i style="height:38%"></i><i style="height:58%"></i><i style="height:46%"></i><i class="alta" style="height:92%"></i><i style="height:64%"></i></div>
+            <span class="selo-mini" style="left:28px;bottom:24px"><i data-i="prova"></i> Prova impressa</span>
+          </div>
+        </article>
+        <article class="etapa" data-rise>
+          <div class="etapa-texto">
+            <p class="etapa-num">Etapa 03 · 3ª fase</p>
+            <h3>A final é em um centro regional.</h3>
+            <div class="etapa-itens">
+              <p><b>Onde —</b> centros regionais no Piauí e na Bahia (lista em breve).</p>
+              <p><b>Prova —</b> 10 questões (8 no Nível 1). Lorem ipsum dolor sit.</p>
+              <p><b>Depois —</b> resultado e premiação. Quis autem vel eum iure.</p>
+            </div>
+          </div>
+          <div class="etapa-arte arte-final" aria-hidden="true">
+            <div class="painel" style="left:28px;top:28px;right:52px">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px"><span style="display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--verde);color:var(--tinta);align-items:center;justify-content:center;font-size:13px"><i data-i="mapa"></i></span><div class="barra" style="width:40%;margin:0"></div></div>
+              <div class="barra" style="width:100%"></div><div class="barra" style="width:70%"></div>
+            </div>
+            <span class="selo-mini escuro" style="right:28px;bottom:24px"><i data-i="trofeu"></i> 10 questões</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== NÍVEIS (resumo da matriz) -->
+  <section id="niveis" class="secao" style="padding-top:0">
+    <div class="conteiner bloco-branco">
+      <div class="secao-cabeca" data-rise>
+        <span class="etiqueta"><i data-i="livro"></i> Níveis</span>
+        <h2 class="titulo">Três níveis, do 4º ao 9º ano.</h2>
+        <p>Resumo da matriz. Divisão dos anos e nomes dos níveis ainda a confirmar.</p>
+      </div>
+      <div class="planos">
+        <article class="plano plano-1" data-rise>
+          <p class="plano-topo">Nível 1 <span class="em-breve">a confirmar</span></p>
+          <h3>Primeiros passos</h3>
+          <p class="grande">4º e 5º <small>ano</small></p>
+          <ul><li><i data-i="check"></i> Troco e compras</li><li><i data-i="check"></i> Necessidade ou desejo</li><li><i data-i="check"></i> Guardar para um objetivo</li></ul>
+          <a href="edital.html#matriz" class="btn btn-branco">Ver a matriz</a>
+        </article>
+        <article class="plano plano-destaque" data-rise>
+          <p class="plano-topo">Nível 2 <span class="tag-amarela">mais escolas</span></p>
+          <h3>Fazendo escolhas</h3>
+          <p class="grande">6º e 7º <small>ano</small></p>
+          <ul><li><i data-i="check"></i> Mesada e orçamento</li><li><i data-i="check"></i> Comparar preços</li><li><i data-i="check"></i> Poupança e metas</li><li><i data-i="check"></i> Lorem ipsum dolor</li></ul>
+          <a href="edital.html#matriz" class="btn btn-verde">Ver a matriz <i data-i="seta" class="ic-seta"></i></a>
+        </article>
+        <article class="plano plano-3" data-rise>
+          <p class="plano-topo">Nível 3 <span class="em-breve">a confirmar</span></p>
+          <h3>Planejando o futuro</h3>
+          <p class="grande">8º e 9º <small>ano</small></p>
+          <ul><li><i data-i="check"></i> Juros e crédito</li><li><i data-i="check"></i> Consumo consciente</li><li><i data-i="check"></i> Planejamento</li></ul>
+          <a href="edital.html#matriz" class="btn btn-branco">Ver a matriz</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== QUEM PODE INSCREVER -->
+  <section id="quem-inscreve" class="secao quem" style="padding-top:0">
+    <div class="conteiner">
+      <div class="secao-cabeca" data-rise>
+        <span class="etiqueta"><i data-i="escola"></i> Quem pode inscrever</span>
+        <h2 class="titulo">A inscrição é feita por quem cuida da escola.</h2>
+      </div>
+      <div class="grade grade-3">
+        <article class="card" data-rise><span class="quem-num">01</span><span class="card-ic"><i data-i="professor"></i></span><h3>Professor</h3><p>Inscreve a escola e acompanha a turma. Lorem ipsum dolor sit amet, consectetur adipiscing.</p></article>
+        <article class="card" data-rise><span class="quem-num">02</span><span class="card-ic"><i data-i="coordenador"></i></span><h3>Coordenador</h3><p>Organiza a participação de várias turmas. Sed do eiusmod tempor incididunt ut labore.</p></article>
+        <article class="card" data-rise><span class="quem-num">03</span><span class="card-ic"><i data-i="secretaria"></i></span><h3>Secretaria municipal</h3><p>Inscreve as escolas da rede de uma vez. Ut enim ad minim veniam, quis nostrud.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== ONDE ACONTECE A 3ª FASE -->
+  <section id="onde" class="secao" style="padding-top:0">
+    <div class="conteiner">
+      <div class="mapa-bloco">
+        <div class="mapa-arte" data-rise>
+          <svg viewBox="0 0 360 610" role="img" aria-label="Mapa ilustrativo do Piauí e da Bahia">
+            <path class="mapa-estado ba" d="M223 245 L238 265 L266 256 L292 238 L313 259 L324 274 L317 292 L326 320 L347 342 L331 371 L306 396 L290 421 L286 461 L290 493 L285 520 L281 551 L268 579 L263 589 L245 572 L230 540 L220 515 L187 497 L151 475 L126 461 L101 443 L76 454 L54 468 L32 464 L25 414 L29 378 L22 346 L18 324 L40 299 L61 319 L86 313 L115 304 L144 288 L169 266 L194 256 Z"/>
+            <path class="mapa-estado pi" d="M187 27 L207 32 L202 54 L218 79 L212 108 L221 140 L232 173 L238 202 L230 227 L223 245 L194 256 L169 266 L144 288 L115 304 L86 313 L61 319 L40 299 L47 274 L72 238 L88 191 L122 176 L144 169 L149 130 L151 112 L162 86 L173 58 Z"/>
+            <circle class="mapa-pulso-anel" cx="168" cy="214" r="9"/><circle class="mapa-pulso" cx="168" cy="214" r="6"/>
+            <circle class="mapa-pulso-anel" cx="210" cy="400" r="9" style="animation-delay:1.3s"/><circle class="mapa-pulso" cx="210" cy="400" r="6"/>
+            <text class="mapa-rotulo" x="150" y="190" text-anchor="middle">Piauí</text>
+            <text class="mapa-rotulo" x="190" y="376" text-anchor="middle">Bahia</text>
+          </svg>
+          <span class="mapa-nota">Mapa ilustrativo</span>
+        </div>
+        <div>
+          <div class="secao-cabeca" data-rise style="margin-bottom:28px">
+            <span class="etiqueta"><i data-i="mapa"></i> Onde acontece a 3ª fase</span>
+            <h2 class="titulo">Centros regionais no Piauí e na Bahia.</h2>
+            <p>Lorem ipsum: a final acontece perto da escola. A lista de centros sai junto com o edital.</p>
+          </div>
+          <ul class="lista-breve">
+            <li data-rise><div><b>Piauí</b><span class="sub">Centros regionais</span></div><span class="em-breve">lista em breve</span></li>
+            <li data-rise><div><b>Bahia</b><span class="sub">Centros regionais</span></div><span class="em-breve">lista em breve</span></li>
+            <li data-rise><div><b>Transporte e horários</b><span class="sub">Orientações para as escolas</span></div><span class="em-breve">em breve</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== CRONOGRAMA -->
+  <section id="cronograma" class="secao" style="padding-top:0">
+    <div class="conteiner">
+      <div class="secao-cabeca" data-rise>
+        <span class="etiqueta"><i data-i="calendario"></i> Cronograma</span>
+        <h2 class="titulo">Do plantio à colheita.</h2>
+        <p>Datas a definir. Lorem ipsum dolor sit amet.</p>
+      </div>
+      <ol class="linha-tempo">
+        <li class="marco agora" data-rise><span class="marco-ic"><i data-i="escola"></i></span><div><h3>Inscrições das escolas</h3><p>Professor, coordenador ou secretaria inscreve a escola.</p><span class="data">Em breve</span></div></li>
+        <li class="marco" data-rise><span class="marco-ic"><i data-i="lisa"></i></span><div><h3>Estudo na Lisa</h3><p>Aulas, prática e tutor de IA liberados para os alunos.</p><span class="data">Data a definir</span></div></li>
+        <li class="marco" data-rise><span class="marco-ic"><i data-i="prova"></i></span><div><h3>1ª fase</h3><p>20 questões, prova impressa na escola.</p><span class="data">Data a definir</span></div></li>
+        <li class="marco" data-rise><span class="marco-ic"><i data-i="prova"></i></span><div><h3>2ª fase</h3><p>30 questões, prova impressa na escola.</p><span class="data">Data a definir</span></div></li>
+        <li class="marco" data-rise><span class="marco-ic"><i data-i="mapa"></i></span><div><h3>3ª fase</h3><p>10 questões em centro regional (8 no Nível 1).</p><span class="data">Data a definir</span></div></li>
+        <li class="marco" data-rise><span class="marco-ic"><i data-i="trofeu"></i></span><div><h3>Resultado e premiação</h3><p>Lorem ipsum dolor sit amet, consectetur.</p><span class="data">Data a definir</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- =============================================================== PREMIAÇÃO (seção escura) -->
+  <section id="premiacao" class="secao secao-escura">
+    <div class="premio-bloom" aria-hidden="true"></div>
+    <div class="conteiner" style="position:relative">
+      <div class="secao-cabeca centro" data-rise>
+        <span class="etiqueta etiqueta-clara"><i data-i="trofeu"></i> Premiação</span>
+        <h2 class="titulo">Cada semente <em class="destaque-amarelo">merece</em> ser vista.</h2>
+        <p>Premiação a definir. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <!-- FOTO: para trocar, substitua o arquivo (mesmo nome) ou o src. 3:2, recortada em faixa. -->
+      <figure class="foto foto-premio" data-rise>
+        <img src="assets/img/foto-medalha-patio.jpg" alt="Três alunos comemoram no pátio da escola; a menina do meio mostra, rindo, uma medalha de fita verde" width="1920" height="1288" loading="lazy" decoding="async" onerror="this.hidden=true">
+      </figure>
+      <div class="medalhas">
+        <article class="medalha prata" data-rise><div class="medalha-disco">2</div><h3>Medalha de prata</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p></article>
+        <article class="medalha ouro" data-rise><div class="medalha-disco">1</div><h3>Medalha de ouro</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p></article>
+        <article class="medalha bronze" data-rise><div class="medalha-disco">3</div><h3>Medalha de bronze</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================================== DÚVIDAS -->
+  <section id="duvidas" class="secao">
+    <div class="conteiner-estreito">
+      <div class="secao-cabeca centro" data-rise>
+        <span class="etiqueta"><i data-i="pergunta"></i> Dúvidas</span>
+        <h2 class="titulo">Perguntas frequentes.</h2>
+      </div>
+      <div class="faq">
+        <details data-rise><summary>Quanto custa participar?<span class="faq-mais" aria-hidden="true"></span></summary><div class="faq-corpo"><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div></details>
+        <details data-rise><summary>Quem pode inscrever a escola?<span class="faq-mais" aria-hidden="true"></span></summary><div class="faq-corpo"><p>Professor, coordenador ou secretaria municipal de educação. Ut enim ad minim veniam, quis nostrud exercitation.</p></div></details>
+        <details data-rise><summary>O aluno precisa de computador para estudar na Lisa?<span class="faq-mais" aria-hidden="true"></span></summary><div class="faq-corpo"><p>Lorem ipsum dolor sit amet. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p></div></details>
+        <details data-rise><summary>Como são aplicadas as provas?<span class="faq-mais" aria-hidden="true"></span></summary><div class="faq-corpo"><p>A 1ª e a 2ª fases são provas impressas, aplicadas na própria escola. A 3ª fase acontece em um centro regional.</p></div></details>
+        <details data-rise><summary>Onde encontro o edital?<span class="faq-mais" aria-hidden="true"></span></summary><div class="faq-corpo"><p>O edital completo fica na página <a href="edital.html" style="font-weight:700;text-decoration:underline">Edital</a>, com versão e data. Excepteur sint occaecat.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <div id="rodape-site"></div>
+</div>
+</div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/scrolltrigger.min.js"></script>
+<script src="assets/js/motion.js"></script>
+<script src="assets/js/chuva.js"></script>
+<script src="assets/js/folhas.js"></script>
+</body>
+</html>

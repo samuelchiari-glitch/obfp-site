@@ -1,0 +1,10 @@
+<!-- Sid, forma "muda": desenho PARADO copiado de mascote/formas.html (formas ainda não aprovadas
+     pelo Samuel em 10/12/2026). Quando forem aprovadas/animadas, substituir este arquivo. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+      <path d="M256,410 C254,350 260,300 256,236" fill="none" stroke="#00BA50" stroke-width="16" stroke-linecap="round"/>
+      <path fill="#00BA50" transform="translate(252,240) rotate(-160) scale(2.3)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z"/>
+      <path fill="#00BA50" transform="translate(259,236) rotate(-24) scale(3.6)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z"/>
+      <path fill="#8B4F2B" d="M184,452 C184,412 222,388 276,388 C330,388 368,412 368,452 C368,459 363,463 356,463 C300,464 246,464 196,463 C189,463 184,459 184,452 Z"/>
+      <path fill="#8B4F2B" d="M128,454 C128,436 140,426 154,426 C166,426 176,434 178,446 C178,452 178,456 176,460 C170,463 140,463 134,462 C130,461 128,458 128,454 Z"/>
+      <g fill="#1E1A18"><rect x="293.3" y="175" width="34" height="50" rx="17" transform="rotate(-7.2 310.3 200)"/><rect x="371.6" y="158.4" width="34" height="50" rx="17" transform="rotate(-7.2 388.6 183.4)"/></g>
+    </svg>

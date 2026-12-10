@@ -1,0 +1,11 @@
+<!-- Sid, forma "nota": desenho PARADO copiado de mascote/formas.html (formas ainda não aprovadas
+     pelo Samuel em 10/12/2026). Quando forem aprovadas/animadas, substituir este arquivo. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+      <path fill="#00BA50" d="M152,196 C232,192 340,194 412,196 C427,196 436,206 436,221 C437,262 435,318 436,360 C436,375 427,385 412,385 C330,388 232,386 152,387 C143,387 139,381 139,372 C138,318 140,262 139,209 C139,201 144,196 152,196 Z"/>
+      <path fill="#00BA50" d="M100,196 C110,196 119,196 124,197 C128,198 130,202 130,209 C131,262 129,318 130,372 C130,380 128,386 123,386 C116,387 108,387 100,387 C86,387 76,377 76,362 C75,318 77,262 76,221 C76,206 86,196 100,196 Z"/>
+      <rect x="160" y="216" width="256" height="150" rx="16" fill="none" stroke="#12306B" stroke-opacity=".22" stroke-width="6"/>
+      <ellipse cx="287" cy="291" rx="72" ry="56" fill="#7FDDA6"/>
+      <circle cx="190" cy="340" r="13" fill="#FFB701"/><circle cx="386" cy="242" r="13" fill="#FFB701"/>
+      <path d="M103,226 V356" stroke="#12306B" stroke-opacity=".22" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+      <g fill="#1E1A18"><rect x="230" y="266" width="34" height="50" rx="17"/><rect x="310" y="266" width="34" height="50" rx="17"/></g>
+    </svg>

@@ -1,0 +1,79 @@
+/* =====================================================================
+   OBFP — TOKENS (cores e fontes num lugar só)
+   ---------------------------------------------------------------------
+   Para trocar a paleta ou as fontes do site inteiro, mexa SÓ aqui.
+   Paleta (ajuste do Samuel, 10/12/2026):
+   - verde da Maria dominante + azul da Maria nas superfícies (o marinho saiu);
+   - TEXTO SEMPRE CINZA: títulos cinza-escuro, subtítulos cinza-claro.
+     Cor no texto só em detalhes (etiquetas, números, links pequenos);
+   - amarelo só em detalhes (moeda, medalha, "em breve");
+   - botões chapados (sem degradê), caixas sem contorno.
+   ===================================================================== */
+
+/* ---------- Fonte: TWK Lausanne (a da Maria) ----------
+   ATENÇÃO, LICENÇA: estes arquivos vieram de outro projeto do Samuel e dizem, no próprio
+   arquivo, que não podem ficar num servidor público sem licença web da Weltkern.
+   Servem para ver o site no computador. Antes de publicar: pedir à Maria os arquivos web
+   licenciados (ou confirmar a licença) e trocar só as 3 linhas abaixo. */
+@font-face { font-family: 'TWK Lausanne'; src: url(../fonts/twk-lausanne-250.ttf) format('truetype'); font-weight: 250; font-display: swap; }
+@font-face { font-family: 'TWK Lausanne'; src: url(../fonts/twk-lausanne-350.ttf) format('truetype'); font-weight: 350; font-display: swap; }
+@font-face { font-family: 'TWK Lausanne'; src: url(../fonts/twk-lausanne-700.ttf) format('truetype'); font-weight: 700; font-display: swap; }
+
+:root {
+  /* ---------- Cores da marca ---------- */
+  --verde: #00BA50;          /* dominante */
+  --verde-claro: #2FD372;    /* folhas, detalhes */
+  --verde-escuro: #007A33;   /* texto verde pequeno e ícones (contraste AA: 4,7:1 ou mais) */
+  --verde-hover: #00A848;    /* botão verde ao passar o mouse */
+  --verde-tinta: #E6F8EE;    /* fundos suaves (chips, painéis) */
+  --verde-tinta-2: #D3F2E0;
+
+  --azul: #2876FF;           /* azul da Maria: ícones, chuva, detalhes, ilustrações */
+  --azul-fundo: #1F6BF0;     /* mesmo azul um tom abaixo, para áreas com texto branco
+                                (o #2876FF puro com texto branco pequeno fica abaixo do mínimo de leitura) */
+  --azul-hover: #195CD6;
+  --azul-tinta: #E8F0FF;
+
+  --amarelo: #FFB701;        /* só detalhes: moeda, medalha, "em breve" */
+  --amarelo-tinta: #FFF4D6;
+
+  --branco: #FFFFFF;
+  --papel: #F5F9F6;          /* superfície principal (branco levemente esverdeado) */
+  --papel-2: #EEF4F0;        /* cartões neutros */
+
+  --semente: #A8693A;        /* marrom: cor exclusiva do mascote */
+  --semente-costura: #C98D5C;
+  --semente-sombra: #8A532B;
+  --semente-rosto: #1E1A18;  /* olhos e boca (mesma cor do mascote/semente.svg) */
+
+  /* ---------- Texto: só cinzas ---------- */
+  --tinta: #1F2329;          /* títulos e texto forte (cinza-escuro) */
+  --tinta-2: #626A75;        /* subtítulos e parágrafos (cinza-claro; ainda legível em todos os fundos) */
+  --tinta-3: #626A75;        /* legendas */
+  --linha: rgba(31, 35, 41, 0.08);   /* só divisórias internas (não há contorno em caixas) */
+
+  /* Cores da chuva da hero (lidas pelo JavaScript) */
+  --chuva-1: #00BA50;   /* verde: metade das gotas */
+  --chuva-2: #2876FF;   /* azul da Maria: um terço */
+  --chuva-3: #7FB0FF;   /* azul claro: detalhe (1 em 6) */
+  /* Folhas e moedas do rodapé */
+  --folha-1: #00BA50;
+  --folha-2: #2FD372;
+  --folha-3: #7FE3A6;
+  --moeda: #FFB701;
+
+  /* ---------- Fontes ---------- */
+  --f-titulo: 'TWK Lausanne', 'Helvetica Neue', Arial, sans-serif;
+  --f-texto: 'TWK Lausanne', 'Helvetica Neue', Arial, sans-serif;
+  --f-titulo-peso: 700;          /* a Lausanne que temos vem em 250 (fina), 350 (normal) e 700 (negrito) */
+  --f-titulo-tracking: -0.035em;
+  --f-titulo-altura: 1.02;
+
+  /* ---------- Raios e sombras (herdados do Terra Sprint) ---------- */
+  --r-pill: 999px;
+  --r-card: 24px;
+  --r-bloco: 28px;
+  --sombra-card: 0 14px 30px -18px rgba(17, 24, 39, 0.22);
+  --sombra-alta: 0 30px 60px -30px rgba(17, 24, 39, 0.26);
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
