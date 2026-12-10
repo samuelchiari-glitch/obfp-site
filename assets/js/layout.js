@@ -35,7 +35,7 @@
   // Mascote da marca no menu (até existir logo oficial). É a cópia do mascote/semente.svg
   // em assets/img (o site precisa levar os próprios arquivos ao ser publicado).
   // Logo: semente sem olhos + só a sigla, da mesma altura da semente (pedido do Samuel, 10/12/2026).
-  var SEMENTE_MINI = '<img class="marca-semente" src="assets/img/semente-logo.svg" alt="" width="25" height="36">';
+  var SEMENTE_MINI = '<img class="marca-semente" src="assets/img/semente-logo.svg" alt="" width="17" height="24">';
   var MARCA = SEMENTE_MINI + '<span class="marca-nome">OBFP</span>';
 
   // ------------------------------------------------------------------ menu
