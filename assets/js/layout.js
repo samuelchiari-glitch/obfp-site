@@ -14,6 +14,10 @@
   function ancora(id) { return (naHome ? '' : 'index.html') + '#' + id; }
 
   // Links do menu. "curto" = aparece na cápsula do computador; os outros só no menu do celular.
+  // Opções da rolagem suave (assets/js/rolagem-suave.js, kit de "Melhorias Claude"): valores de
+  // fábrica do SAEB. Só acrescenta o menu do celular aberto à lista de quando a rodinha fica com o navegador.
+  window.ROLAGEM_SUAVE_OPCOES = { bloquearSe: 'dialog[open], #menuMobile.aberto' };
+
   var LINKS = [
     { id: 'por-que', rotulo: 'Por que participar' },
     { id: 'sid', rotulo: 'Conheça o Sid' },

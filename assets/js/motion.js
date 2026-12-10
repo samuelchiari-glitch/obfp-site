@@ -237,4 +237,41 @@
       barra.style.width = (p * 100).toFixed(1) + '%';
     }, { passive: true });
   }
+
+  // ---------------------------------------------------------------- 12. brilho verde que segue o mouse (a partir da 2ª seção)
+  // Um círculo verde bem difuso, atrás do conteúdo, que vai atrás do mouse com atraso.
+  // Só aparece com o mouse abaixo da primeira seção (hero, topo das famílias, topo dos documentos).
+  // Não liga no celular/tablet (sem mouse) nem com "reduzir movimento".
+  (function () {
+    var main = document.getElementById('conteudo');
+    var primeira = main && main.firstElementChild;
+    if (!primeira || reduzido || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    var ATRASO = 420;   // ms: quanto maior, mais o brilho "demora" para chegar ao mouse
+    var el = document.createElement('div');
+    el.className = 'brilho-mouse';
+    el.setAttribute('aria-hidden', 'true');
+    main.parentNode.insertBefore(el, main);
+    var mx = 0, my = 0, x = 0, y = 0, visto = false, quadro = 0, antes = 0;
+    function mostrar() {
+      var ligado = visto && my > primeira.getBoundingClientRect().bottom;
+      el.classList.toggle('ligado', ligado);
+    }
+    function passo(t) {
+      var dt = antes ? Math.min(t - antes, 50) : 16; antes = t;
+      var k = 1 - Math.exp(-dt / ATRASO);
+      x += (mx - x) * k; y += (my - y) * k;
+      el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
+      if (Math.abs(mx - x) < 0.5 && Math.abs(my - y) < 0.5) { quadro = 0; antes = 0; return; }   // chegou: o laço para
+      quadro = requestAnimationFrame(passo);
+    }
+    window.addEventListener('pointermove', function (e) {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+      mx = e.clientX; my = e.clientY;
+      if (!visto) { visto = true; x = mx; y = my; }   // primeira vez: nasce no mouse, não voa do canto
+      mostrar();
+      if (!quadro) quadro = requestAnimationFrame(passo);
+    }, { passive: true });
+    window.addEventListener('scroll', mostrar, { passive: true });
+    document.documentElement.addEventListener('mouseleave', function () { el.classList.remove('ligado'); });
+  })();
 })();

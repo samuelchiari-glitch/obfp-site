@@ -1,0 +1,6 @@
+/* Rolagem suave · complemento do rolagem-suave.js
+   Ao clicar num link "#secao", o motor leva o foco para a seção de destino
+   (o leitor de tela e o "pular para o conteúdo" dependem disso). A seção
+   não é um botão: sem contorno de foco em volta dela inteira. */
+[data-rolagem-foco]:focus,
+[data-rolagem-foco]:focus-visible { outline: none; }

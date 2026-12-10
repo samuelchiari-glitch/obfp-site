@@ -112,7 +112,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .btn:hover .ic-seta { transform: translateX(3px); }
 .btn:hover .ic-desce { transform: translateY(3px); }
 .btn-sm { padding: 9px 16px; font-size: 13px; }
-.btn-verde { color: var(--tinta); background: var(--verde); }        /* texto escuro: branco sobre este verde não dá leitura */
+.btn-verde { color: #fff; background: var(--verde); }   /* texto branco: pedido do Samuel (10/12/2026). Contraste 2,6:1, abaixo do mínimo de leitura (4,5:1) */
 .btn-verde:hover { background: var(--verde-hover); }
 .btn-azul { color: #fff; background: var(--azul-fundo); }
 .btn-azul:hover { background: var(--azul-hover); }
@@ -248,6 +248,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 /* ---------------------------------------------------------------- frase que foca palavra por palavra (GSAP) */
 .frase { padding-top: 96px; padding-bottom: 96px; text-align: center; }
 .frase .titulo { font-size: clamp(2rem, 5vw, 4.1rem); line-height: 1.1; max-width: 56rem; margin: 0 auto; }
+.frase-sub { max-width: 34rem; margin: 22px auto 0; font-size: clamp(1rem, 0.95rem + 0.3vw, 1.15rem); line-height: 1.6; color: var(--tinta-2); }
 .reveal-word { display: inline-block; }
 
 /* ---------------------------------------------------------------- cartões (Terra Sprint services) */
@@ -681,3 +682,18 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .sid-papeis li { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px; }
 }
 @media (max-width: 767px) { .sid-arte { max-width: 240px; } }
+
+/* =====================================================================
+   BRILHO VERDE QUE SEGUE O MOUSE (motion.js, item 12). Fica atrás do
+   conteúdo (o <main> sobe uma camada) e na frente do fundo da página.
+   Some em fundos chapados (Premiação azul, rodapé), de propósito.
+   ===================================================================== */
+#conteudo { position: relative; z-index: 1; }
+.brilho-mouse {
+  position: fixed; left: 0; top: 0; z-index: 0; pointer-events: none;
+  width: 900px; height: 900px; margin: -450px 0 0 -450px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(0,186,80,0.24), rgba(0,186,80,0.11) 45%, rgba(0,186,80,0) 100%);
+  opacity: 0; transition: opacity .9s ease; will-change: transform;
+}
+.brilho-mouse.ligado { opacity: 1; }
+@media print { .brilho-mouse { display: none; } }
