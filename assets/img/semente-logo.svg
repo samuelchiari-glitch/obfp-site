@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="118 54 276 402" width="276" height="402">
-  <!-- LOGO do menu/rodapé: a semente SEM os olhos (pedido do Samuel, 10/12/2026) e recortada justa
-       (sem o respiro em volta). Feita a partir de assets/img/semente.svg.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="118 -2 276 458" width="276" height="458">
+  <!-- LOGO do menu: a semente SEM os olhos (pedido do Samuel, 10/12/2026) e recortada justa
+       (sem o respiro em volta). Broto maior e mais gordo que o do mascote (folhas ~1,7x mais
+       compridas e ~2x mais largas, caule 16 em vez de 8), para aparecer no tamanho pequeno. Feita a partir de assets/img/semente.svg.
        Mascote OBFP: semente (versão definitiva, aprovada pelo Samuel em 10/12/2026).
        Desenhada à mão, em partes separadas para animar.
        Cores: corpo e aba #8B4F2B, rosto #1E1A18 (preto quente), broto #00BA50.
@@ -10,16 +11,16 @@
 
   <g id="broto">
     <g transform="translate(256,122)">
-      <path id="caule" d="M0,0 C0,-10 -2,-18 0,-28" fill="none" stroke="#00BA50" stroke-width="8" stroke-linecap="round"/>
+      <path id="caule" d="M0,0 C0,-10 -2,-18 0,-28" fill="none" stroke="#00BA50" stroke-width="16" stroke-linecap="round"/>
     </g>
     <g transform="translate(254,96)">
       <g id="folha-esquerda">
-        <path transform="rotate(-152) scale(0.82)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
+        <path transform="rotate(-152) scale(1.45,1.8)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
       </g>
     </g>
     <g transform="translate(257,94)">
       <g id="folha-direita">
-        <path transform="rotate(-32)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
+        <path transform="rotate(-32) scale(1.72,2.05)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
       </g>
     </g>
   </g>

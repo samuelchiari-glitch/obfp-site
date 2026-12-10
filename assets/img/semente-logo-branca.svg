@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="118 -2 276 458" width="276" height="458">
+  <!-- LOGO do RODAPÉ (fundo azul): igual a semente-logo.svg, mas com o corpo BRANCO em vez de marrom
+       (pedido do Samuel, 10/12/2026). Se mudar uma, mudar a outra.
+       LOGO do menu: a semente SEM os olhos (pedido do Samuel, 10/12/2026) e recortada justa
+       (sem o respiro em volta). Broto maior e mais gordo que o do mascote (folhas ~1,7x mais
+       compridas e ~2x mais largas, caule 16 em vez de 8), para aparecer no tamanho pequeno. Feita a partir de assets/img/semente.svg.
+       Mascote OBFP: semente (versão definitiva, aprovada pelo Samuel em 10/12/2026).
+       Desenhada à mão, em partes separadas para animar.
+       Cores: corpo e aba #8B4F2B, rosto #1E1A18 (preto quente), broto #00BA50.
+       A "linha branca" é o vão entre o corpo principal e a aba (deixa ver o fundo).
+       Cada folha e o caule têm a base na origem (0,0) do próprio grupo:
+       para "brotar", anime transform (scale/rotate) com transform-origin: 0 0. -->
+
+  <g id="broto">
+    <g transform="translate(256,122)">
+      <path id="caule" d="M0,0 C0,-10 -2,-18 0,-28" fill="none" stroke="#00BA50" stroke-width="16" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(254,96)">
+      <g id="folha-esquerda">
+        <path transform="rotate(-152) scale(1.45,1.8)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
+      </g>
+    </g>
+    <g transform="translate(257,94)">
+      <g id="folha-direita">
+        <path transform="rotate(-32) scale(1.72,2.05)" d="M0,0 C10,-24 38,-30 55,-9 Q61,-1 55,5 C38,22 10,18 0,0 Z" fill="#00BA50"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="corpo">
+    <path id="corpo-principal" d="M238.5,119.4 C244.2,118.5 250.0,118 256.0,118 C334.2,118 389.4,200 389.4,292 C389.4,360 350.3,404 306.6,428 C288.2,438 272.1,452 256.0,452 C252.3,452 248.6,451.3 245.0,450 C237.6,446.7 229.4,440.6 224.5,434.7 C140.9,332.8 142.6,212.9 216.3,131.7 C221.6,126.1 230.5,121.2 238.5,119.4 Z" fill="#FFFFFF"/>
+    <path id="aba" d="M182.5,413.2 C148.9,387.5 122.6,347.8 122.6,292 C122.6,234.4 144.2,180.7 179.6,148.6 C199.4,135.7 203.1,138.8 188.8,156.5 C141.0,227.3 140.4,319.6 194.0,403.8 C207.2,422.1 202.6,425.8 182.5,413.2 Z" fill="#FFFFFF"/>
+  </g>
+
+</svg>

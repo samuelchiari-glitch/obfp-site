@@ -35,8 +35,10 @@
   // Mascote da marca no menu (até existir logo oficial). É a cópia do mascote/semente.svg
   // em assets/img (o site precisa levar os próprios arquivos ao ser publicado).
   // Logo: semente sem olhos + só a sigla, da mesma altura da semente (pedido do Samuel, 10/12/2026).
-  var SEMENTE_MINI = '<img class="marca-semente" src="assets/img/semente-logo.svg" alt="" width="17" height="24">';
+  var SEMENTE_MINI = '<img class="marca-semente" src="assets/img/semente-logo.svg" alt="" width="17" height="27">';
   var MARCA = SEMENTE_MINI + '<span class="marca-nome">OBFP</span>';
+  // No rodapé (fundo azul) a semente é branca (pedido do Samuel, 10/12/2026).
+  var MARCA_RODAPE = MARCA.replace('semente-logo.svg', 'semente-logo-branca.svg');
 
   // ------------------------------------------------------------------ menu
   var topo = document.getElementById('topo-site');
@@ -88,7 +90,7 @@
           '<p class="rodape-email" data-rise>Ou escreva para <a href="mailto:contato@exemplo.org">contato@exemplo.org</a> (provisório)</p>' +
         '</div>' +
         '<div class="rodape-base">' +
-          '<span class="marca">' + MARCA + '</span>' +
+          '<span class="marca">' + MARCA_RODAPE + '</span>' +
           '<nav class="rodape-links" aria-label="Rodapé">' +
             '<a href="edital.html">Edital</a>' +
             '<a href="termos.html">Termos de uso</a>' +

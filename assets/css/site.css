@@ -65,7 +65,10 @@ h1, h2, h3 { overflow-wrap: break-word; }
 }
 .nav-capsula.rolou { background: rgba(255,255,255,0.94); box-shadow: 0 20px 44px -16px rgba(17,24,39,0.26); }
 .marca { display: inline-flex; align-items: center; gap: 6px; }
-.marca-semente { width: auto; height: 24px; flex: none; }   /* semente-logo.svg: recorte justo, sem olhos */
+.marca-semente { width: auto; height: 27.34px; margin-top: -3.34px; flex: none; }
+/* semente-logo.svg: recorte justo, sem olhos. O corpo da semente tem a altura das letras (24 px);
+   o broto, maior que o do mascote, passa um pouco acima delas (a margem negativa não deixa ele
+   mexer no alinhamento nem na altura do menu). */
 /* a sigla com a altura das maiúsculas igual à da semente: ajustado medindo a fonte */
 .marca-nome { font-family: var(--f-titulo); font-weight: 700; font-size: 32px; line-height: 0.75; letter-spacing: -0.03em; color: var(--tinta); }
 .nav-links { display: none; align-items: center; gap: 2px; }
@@ -598,6 +601,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .doc-layout { display: block; padding: 0 0 24px; }
   .doc-corpo { box-shadow: none; border: 0; padding: 0; }
   .rodape { background: #fff; color: var(--tinta); padding: 24px 0; }
+  .rodape-base .marca-semente { filter: brightness(0.45); }   /* semente branca sumiria no papel */
   .rodape .titulo, .rodape-base .marca-nome, .rodape-links, .rodape-assina, .rodape-email, .rodape-cta p.lead { color: var(--tinta) !important; }
 }
 
