@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OBFP — Olimpíada Brasileira de Finanças Pessoais</title>
 <meta name="description" content="Olimpíada Brasileira de Finanças Pessoais para escolas do Piauí e da Bahia, do 4º ao 9º ano.">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20261210b">
-<link rel="stylesheet" href="assets/css/site.css?v=20261210b">
-<link rel="stylesheet" href="assets/css/rolagem-suave.css?v=20261210b">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20261210c">
+<link rel="stylesheet" href="assets/css/site.css?v=20261210c">
+<link rel="stylesheet" href="assets/css/rolagem-suave.css?v=20261210c">
 </head>
 <body data-pagina="inicio">
 <div class="moldura">
@@ -133,9 +133,11 @@
   <section id="sid" class="secao" style="padding-top:0" aria-labelledby="sid-titulo">
     <div class="conteiner">
       <div class="sid-bloco">
-        <div class="sid-arte" data-rise>
+        <!-- O Sid animado: a história do mascote (assets/js/mascote/, cópia de mascote/anima/, sem mudar nada)
+             + a entrada (surge, quica, pausa) em assets/js/sid.js. Sem JavaScript, fica a semente parada. -->
+        <div class="sid-arte" role="img" aria-label="O Sid: uma semente com olhinhos que é regada e vira muda, nota, carteira e volta a ser semente">
           <span class="sid-halo" aria-hidden="true"></span>
-          <img class="sid-grande" src="assets/img/semente.svg" alt="O Sid: uma semente marrom com olhinhos e um broto verde" width="512" height="512" data-drift="2">
+          <div class="sid-historia" id="sidHistoria"><img class="sid-reserva" src="assets/img/semente.svg" alt="" width="512" height="512"></div>
         </div>
         <div class="sid-texto">
           <span class="etiqueta" data-rise><i data-i="broto"></i> O mascote</span>
@@ -149,14 +151,6 @@
           </ul>
         </div>
       </div>
-      <!-- As formas do Sid: desenhos PARADOS (mascote/formas.html), ainda não aprovados.
-           Para trocar, substitua os arquivos assets/img/sid-*.svg (mesmos nomes). -->
-      <ol class="sid-trilha" aria-label="O Sid se transforma ao longo da jornada">
-        <li data-rise><img src="assets/img/semente.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Semente</span></li>
-        <li data-rise><img src="assets/img/sid-muda.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Muda</span></li>
-        <li data-rise><img src="assets/img/sid-nota.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Nota</span></li>
-        <li data-rise><img src="assets/img/sid-carteira.svg" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Carteira</span></li>
-      </ol>
     </div>
   </section>
 
@@ -382,13 +376,14 @@
 </div>
 </div>
 
-<script src="assets/js/icons.js?v=20261210b"></script>
-<script src="assets/js/layout.js?v=20261210b"></script>
+<script src="assets/js/icons.js?v=20261210c"></script>
+<script src="assets/js/layout.js?v=20261210c"></script>
 <script src="assets/vendor/gsap.min.js"></script>
 <script src="assets/vendor/scrolltrigger.min.js"></script>
-<script src="assets/js/motion.js?v=20261210b"></script>
-<script src="assets/js/chuva.js?v=20261210b"></script>
-<script src="assets/js/folhas.js?v=20261210b"></script>
-<script src="assets/js/rolagem-suave.js?v=20261210b"></script>
+<script src="assets/js/motion.js?v=20261210c"></script>
+<script src="assets/js/chuva.js?v=20261210c"></script>
+<script src="assets/js/folhas.js?v=20261210c"></script>
+<script src="assets/js/rolagem-suave.js?v=20261210c"></script>
+<script type="module" src="assets/js/sid.js?v=20261210c"></script>
 </body>
 </html>
