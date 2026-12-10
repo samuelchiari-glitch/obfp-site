@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Medalha de prata">
+  <!-- Medalha de prata da OBFP, no estilo do mascote (aprovado em 10/12/2026): disco com a aba separada por um
+       vão e pontas arredondadas (como a semente), fita verde #00BA50 e verde-escuro #007A33 (no site; o original em mascote/medalhas/ tem azul #2876FF, que sumia no fundo azul da Premiação: pedido do Samuel, 10/12/2026), olhos iguais aos do mascote (34x50, 80 de distância).
+       A única animação é o piscar (CSS dentro do próprio SVG; funciona também como <img>). -->
+  <style>
+    .pisca { transform-box: fill-box; transform-origin: center; animation: piscar 6.4s -2.3s infinite; }
+    @keyframes piscar {
+      0%, 38%, 41.5%, 86%, 88.6%, 91%, 93.6%, 100% { transform: scaleY(1); }
+      39.8% { transform: scaleY(.1); }
+      87.3% { transform: scaleY(.1); }
+      92.3% { transform: scaleY(.1); }
+    }
+    @media (prefers-reduced-motion: reduce) { .pisca { animation: none; } }
+  </style>
+  <g id="fita" stroke-linejoin="round" stroke-width="18">
+    <path d="M300,30 H362 L292,192 H230 Z" fill="#007A33" stroke="#007A33"/>
+    <path d="M150,30 H212 L282,192 H220 Z" fill="#00BA50" stroke="#00BA50"/>
+  </g>
+  <rect id="argola" x="224" y="158" width="64" height="40" rx="16" fill="#A4AFBE"/>
+  <g id="disco">
+    <path id="corpo" d="M253.91,180.02 A142.00,142.00 0 0 1 272.17,463.08 A4.00,4.00 0 0 1 270.47,462.90 A152.50,152.50 0 0 1 252.24,180.41 A4.00,4.00 0 0 1 253.91,180.02 Z" fill="#C5CED9"/>
+    <path id="aba" d="M230.24,461.64 A142.00,142.00 0 0 1 212.51,186.82 A2.50,2.50 0 0 1 214.85,191.14 A163.50,163.50 0 0 0 232.01,457.06 A2.50,2.50 0 0 1 230.24,461.64 Z" fill="#C5CED9"/>
+    <circle cx="282" cy="322" r="96" fill="#A4AFBE" fill-opacity=".35"/>
+  </g>
+  <g id="olhos" fill="#1E1A18">
+    <g transform="translate(242 322)"><rect class="pisca" x="-17" y="-25" width="34" height="50" rx="17"/></g>
+    <g transform="translate(322 322)"><rect class="pisca" x="-17" y="-25" width="34" height="50" rx="17"/></g>
+  </g>
+</svg>

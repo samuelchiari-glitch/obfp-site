@@ -438,14 +438,8 @@ h1, h2, h3 { overflow-wrap: break-word; }
   transition: transform .35s var(--ease), background .3s;
 }
 .medalha:hover { transform: translateY(-4px); background: rgba(255,255,255,0.16); }
-.medalha-disco {
-  width: 74px; height: 74px; margin: 0 auto 18px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 24px; color: var(--tinta);
-  box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset, 0 -4px 10px rgba(0,0,0,0.18) inset, 0 16px 30px -12px rgba(0,0,0,0.5);
-}
-.ouro .medalha-disco { background: radial-gradient(circle at 35% 30%, #FFE08A, var(--amarelo) 60%, #D99A00); }
-.prata .medalha-disco { background: radial-gradient(circle at 35% 30%, #FFFFFF, #D7DEE9 60%, #A9B4C6); }
-.bronze .medalha-disco { background: radial-gradient(circle at 35% 30%, #F3C49B, #C98D5C 60%, #9C6233); }
+/* medalhas desenhadas no estilo do Sid (mascote/medalhas/, cópias em assets/img/medalha-*.svg); piscam sozinhas */
+.medalha-img { display: block; width: 150px; height: auto; margin: -8px auto 10px; filter: drop-shadow(0 14px 18px rgba(0,0,0,0.22)); }
 .medalha h3 { font-size: 18px; font-weight: 800; }
 .medalha p { margin-top: 6px; font-size: 14.5px; color: rgba(255,255,255,0.9); line-height: 1.55; }
 @media (min-width: 768px) { .medalhas { grid-template-columns: repeat(3, 1fr); } }
